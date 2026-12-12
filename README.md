@@ -3,7 +3,6 @@
 [![npm](https://badgen.net/npm/v/airthings-consumer-mcp)](https://www.npmjs.com/package/airthings-consumer-mcp)
 [![node](https://badgen.net/npm/node/airthings-consumer-mcp)](https://www.npmjs.com/package/airthings-consumer-mcp)
 [![downloads](https://badgen.net/npm/dt/airthings-consumer-mcp)](https://www.npmjs.com/package/airthings-consumer-mcp)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/michaelahern/airthings-consumer-mcp)
 
 A Model Context Protocol (MCP) server for Airthings Air Quality Monitor devices.
 
@@ -53,68 +52,39 @@ $ claude
   Bedroom device appears offline or not reporting data.
 ```
 
-## Amazon Q
+## Amazon Kiro
 
-Config: [`.amazonq/mcp.json`](.amazonq/mcp.json)
+Config: [`.kiro/settings/mcp.json`](.kiro/settings/mcp.json)
 
 ```text
-$ q
-✓ airthings_consumer_mcp loaded in 0.95 s
+$ kiro-cli
+                            
+          ⣀⣤⣤⣶⣶⣤⣤⣄⡀         
+        ⢠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣄       
+        ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄      
+       ⢸⣿⣿⣿⣿⣿⣿⠁⢹⣿⠁⢹⣿⣿⣧        Welcome to Kiro CLI V3
+       ⢸⣿⣿⣿⣿⣿⣿⣄⣼⣿⣄⣼⣿⣿⣿        Learn more: https://kiro.dev/docs/cli/v3/
+       ⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿         
+      ⢰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿        kiro-cli --v2   Launch the previous experience instead
+      ⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃      
+        ⠸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠁       
+         ⠙⠛⠛⠛⠋⠁⠙⠛⠛⠉         
+                            
 
+  Use #airthings to get the current indoor air quality and provide an opinion on the current readings.                                                                                                                                                                                                                                                              
+ 
+▸ 1 MCP call · 1 other call
 
-    ⢠⣶⣶⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣶⣿⣿⣿⣶⣦⡀⠀
- ⠀⠀⠀⣾⡿⢻⣿⡆⠀⠀⠀⢀⣄⡄⢀⣠⣤⣤⡀⢀⣠⣤⣤⡀⠀⠀⢀⣠⣤⣤⣤⣄⠀⠀⢀⣤⣤⣤⣤⣤⣤⡀⠀⠀⣀⣤⣤⣤⣀⠀⠀⠀⢠⣤⡀⣀⣤⣤⣄⡀⠀⠀⠀⠀⠀⠀⢠⣿⣿⠋⠀⠀⠀⠙⣿⣿⡆
- ⠀⠀⣼⣿⠇⠀⣿⣿⡄⠀⠀⢸⣿⣿⠛⠉⠻⣿⣿⠛⠉⠛⣿⣿⠀⠀⠘⠛⠉⠉⠻⣿⣧⠀⠈⠛⠛⠛⣻⣿⡿⠀⢀⣾⣿⠛⠉⠻⣿⣷⡀⠀⢸⣿⡟⠛⠉⢻⣿⣷⠀⠀⠀⠀⠀⠀⣼⣿⡏⠀⠀⠀⠀⠀⢸⣿⣿
- ⠀⢰⣿⣿⣤⣤⣼⣿⣷⠀⠀⢸⣿⣿⠀⠀⠀⣿⣿⠀⠀⠀⣿⣿⠀⠀⢀⣴⣶⣶⣶⣿⣿⠀⠀⠀⣠⣾⡿⠋⠀⠀⢸⣿⣿⠀⠀⠀⣿⣿⡇⠀⢸⣿⡇⠀⠀⢸⣿⣿⠀⠀⠀⠀⠀⠀⢹⣿⣇⠀⠀⠀⠀⠀⢸⣿⡿
- ⢀⣿⣿⠋⠉⠉⠉⢻⣿⣇⠀⢸⣿⣿⠀⠀⠀⣿⣿⠀⠀⠀⣿⣿⠀⠀⣿⣿⡀⠀⣠⣿⣿⠀⢀⣴⣿⣋⣀⣀⣀⡀⠘⣿⣿⣄⣀⣠⣿⣿⠃⠀⢸⣿⡇⠀⠀⢸⣿⣿⠀⠀⠀⠀⠀⠀⠈⢿⣿⣦⣀⣀⣀⣴⣿⡿⠃
- ⠚⠛⠋⠀⠀⠀⠀⠘⠛⠛⠀⠘⠛⠛⠀⠀⠀⠛⠛⠀⠀⠀⠛⠛⠀⠀⠙⠻⠿⠟⠋⠛⠛⠀⠘⠛⠛⠛⠛⠛⠛⠃⠀⠈⠛⠿⠿⠿⠛⠁⠀⠀⠘⠛⠃⠀⠀⠘⠛⠛⠀⠀⠀⠀⠀⠀⠀⠀⠙⠛⠿⢿⣿⣿⣋⠀⠀
- ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠿⢿⡧
-
-╭─────────────────────────────── Did you know? ────────────────────────────────╮
-│                                                                              │
-│        You can enable custom tools with MCP servers. Learn more with         │
-│                                    /help                                     │
-│                                                                              │
-╰──────────────────────────────────────────────────────────────────────────────╯
-
-/help all commands  •  ctrl + j new lines  •  ctrl + s fuzzy search
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🤖 You are chatting with claude-4-sonnet
-
-> Use #airthings to get the current indoor air quality and provide an opinion on the current readings.
-
-> I'll get the current air quality readings from your Airthings devices and provide an analysis.
-
-🛠️  Using tool: airthings from mcp server airthings_consumer_mcp
- ⋮ 
- ● Running airthings with the param:
- ⋮  {
- ⋮    "arguments": {},
- ⋮    "name": "airthings"
- ⋮  }
-
-> ## Kitchen Air Quality - Very Good Overall
-
-Excellent readings:
-• **Radon**: 0.89 pCi/L (well below EPA action level of 4 pCi/L)
-• **CO2**: 465 ppm (good ventilation - below 600 ppm is ideal)
-• **Temperature**: 69.6°F (comfortable range)
-• **VOCs**: 114 ppb (good level for indoor air)
-
-Good readings:
-• **PM2.5/PM1**: 2 mg/m³ (low particulate matter levels)
-• **Pressure**: 79,226 Pa (normal atmospheric pressure)
-
-Needs attention:
-• **Humidity**: 34% (low - ideal range is 40-60% for comfort and health)
-
-Recommendations:
-• Consider adding a humidifier to bring humidity up to the 40-60% range
-• The low humidity could cause dry skin, respiratory irritation, and static electricity
-• All other readings indicate excellent air quality with good ventilation
-
-Bedroom Status:
-• Device appears offline or not reporting data - you may want to check the device connection or battery status
-
-Overall, your kitchen has excellent air quality with just the humidity needing some attention!
+• Kitchen air quality is good overall. A few readings are worth watching.
+  
+  Kitchen (View Plus)
+  - CO2, 437 ppm: Excellent. Ventilation is good, and outdoor air is around 420 ppm.
+  - VOC, 134 ppb: Good. Airthings treats under 250 ppb as good.
+  - PM1 and PM2.5, 0: Excellent. There are no detectable particles. The unit shows as "mgpc", which is probably a labeling quirk. It should be µg/m³.
+  - Radon, 2.7 pCi/L (short-term average): Moderate. This is below the EPA action level of 4 pCi/L. It is right at the WHO reference level of 2.7 pCi/L (100 Bq/m³). A short-term average swings a lot, so look at the long-term average before deciding anything. If the long-term figure stays near or above 2.7, consider mitigation or better ventilation, especially in a lived-in space.
+  - Humidity, 34%: A bit dry. The comfortable range is 40–60%. This is common in winter and can cause dry skin and static. A humidifier would help.
+  - Temperature, 61.1°F: Cool. That is fine if it's intentional or the room is unoccupied.
+  - Pressure, 78,478 Pa (about 785 hPa): This is much lower than sea-level pressure (about 1013 hPa). It's normal at roughly 2,000 m (6,500 ft) elevation. If you don't live at that altitude, check the device.
+  
+  The air is clean in terms of CO2, VOCs and particles. The radon level and the dry air are the two things I'd keep an eye on.
 ```

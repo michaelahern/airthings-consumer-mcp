@@ -36,15 +36,15 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "~1.29",
+    "@modelcontextprotocol/sdk": "~1.32",
     "airthings-consumer-api": "^1"
   },
   "devDependencies": {
     "@anthropic-ai/mcpb": "~2.1",
     "@eslint/js": "^10",
     "@eslint/json": "^2",
-    "@eslint/markdown": "^8",
-    "@stylistic/eslint-plugin": "^5",
+    "@eslint/markdown": "^9",
+    "@stylistic/eslint-plugin": "^6",
     "@types/node": "^22",
     "eslint": "^10",
     "eslint-plugin-jsonc": "^3",
